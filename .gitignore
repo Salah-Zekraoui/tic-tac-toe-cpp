@@ -1,0 +1,34 @@
+# Compiled executables
+*.exe
+*.out
+TicTacToe
+a.out
+
+# Object files
+*.o
+*.obj
+
+# Visual Studio files
+*.vcxproj
+*.vcxproj.user
+*.sln
+*.pdb
+*.ilk
+
+# Code::Blocks files
+*.cbp
+*.layout
+*.depend
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# IDE files
+.vscode/
+.vs/
+
+# System files
+Thumbs.db
+.DS_Store
